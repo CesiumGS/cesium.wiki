@@ -1,7 +1,7 @@
 CesiumJS is built with care; code is publicly peer-reviewed, is unit tested with over 90% code coverage, and is statically analyzed, documented, and developed by an experienced team.
 
 ## Dynamic Geospatial Visualization
-- Use [3D Tiles](https://sandcastle.cesium.com/?src=3D%20Tiles%20Photogrammetry&label=3D%20Tiles) to stream, style, and interact with heterogeneous 3D data, including photogrammetry models, 3D buildings, CAD and BIM exterior and interiors, and point clouds.
+- Use [3D Tiles](https://sandcastle.cesium.com/?id=3d-tiles-photogrammetry) to stream, style, and interact with heterogeneous 3D data, including photogrammetry models, 3D buildings, CAD and BIM exterior and interiors, and point clouds.
   - [Style point clouds](https://sandcastle.cesium.com/?src=3D%20Tiles%20Point%20Cloud%20Shading.html) with size attenuation and Eye-Dome Lighting.
   - Classify [3D tilesets](https://sandcastle.cesium.com/?src=3D%20Tiles%20Photogrammetry%20Classification.html) or [terrain](https://sandcastle.cesium.com/?src=3D%20Tiles%20Terrain%20Classification.html) with another 3D tileset or graphics primitive.  [Invert classification](https://sandcastle.cesium.com/?src=Classification.html)
   - Optimize streaming performance with [Google Draco](https://cesium.com/blog/2018/04/09/draco-compression/) mesh and point cloud compression.
@@ -10,17 +10,17 @@ CesiumJS is built with care; code is publicly peer-reviewed, is unit tested with
 - Stream terrain, imagery, 3D Tiles, and glTF assets from [Cesium ion](https://sandcastle.cesium.com/?src=Sentinel-2.html&amp;label=ion%20Assets).
 - Use legacy Google Earth Enterprise [terrain and imagery](https://sandcastle.cesium.com/?src=Google%20Earth%20Enterprise.html)
 - Industry standard vector formats, such as [KML](https://sandcastle.cesium.com/?src=KML.html&amp;label=DataSources), [GeoJSON and TopoJSON](https://sandcastle.cesium.com/?src=GeoJSON%20and%20TopoJSON.html&amp;label=DataSources), including terrain clamping.
-- Draw [3D models](https://sandcastle.cesium.com/?src=3D%20Models.html) using glTF 2.0 with Physically-Based Rendering (PBR) materials, animations, skins, and morph targets.  Clamp models to terrain and highlight their [silhouette](https://sandcastle.cesium.com/?src=3D%20Models%20Coloring.html). Use the binary glTF, Google Draco, and [WEB3D_quantized_attributes](https://github.com/KhronosGroup/glTF/blob/master/extensions/Vendor/WEB3D_quantized_attributes/README.md) extensions to reduce the file size.
+- Draw [3D models](https://sandcastle.cesium.com/?src=3D%20Models.html) using glTF 2.0 with Physically-Based Rendering (PBR) materials, animations, skins, and morph targets.  Clamp models to terrain and highlight their [silhouette](https://sandcastle.cesium.com/?src=3D%20Models%20Coloring.html). Use the binary glTF, Google Draco, and [WEB3D_quantized_attributes](https://github.com/KhronosGroup/glTF/blob/main/extensions/1.0/Vendor/WEB3D_quantized_attributes/README.md) extensions to reduce the file size.
 - Create data-driven time-dynamic scenes using [CZML](https://sandcastle.cesium.com/?src=CZML.html) and stream massive amounts of time-dynamic data with [multi-part CZML](https://sandcastle.cesium.com/?src=Multi-part%20CZML.html).
 - Draw and style a wide range of geometries:
-  - [Polylines](https://sandcastle.cesium.com/?src=Polylines.html) and [dashed polylines](https://sandcastle.cesium.com/?src=Polyline%20Dash.html)
+  - [Polylines](https://sandcastle.cesium.com/?id=polyline) and [dashed polylines](https://sandcastle.cesium.com/?src=Polyline%20Dash.html)
   - [Billboards](https://sandcastle.cesium.com/?src=Billboards.html)
   - [Labels](https://sandcastle.cesium.com/?src=Labels.html)
   - [Points](https://sandcastle.cesium.com/?src=Points.html)
-  - Draw and extrude [polygons, polygons with holes](https://sandcastle.cesium.com/?src=Polygon.html&amp;label=Geometries), [rectangles](https://sandcastle.cesium.com/?src=Rectangle.html&amp;label=Geometries), [circles and ellipses](https://sandcastle.cesium.com/?src=Ellipse.html&amp;label=Geometries)
-  - [Boxes](https://sandcastle.cesium.com/?src=Box.html&amp;label=Geometries), [cylinders](https://sandcastle.cesium.com/?src=Cylinder.html&amp;label=Geometries), [spheres and ellipsoids](https://sandcastle.cesium.com/?src=Ellipsoid.html&amp;label=Geometries)
+  - Draw and extrude [polygons, polygons with holes](https://sandcastle.cesium.com/?src=Polygon.html&amp;label=Geometries), [rectangles](https://sandcastle.cesium.com/?src=Rectangle.html&amp;label=Geometries), [circles and ellipses](https://sandcastle.cesium.com/?id=circles-and-ellipses)
+  - [Boxes](https://sandcastle.cesium.com/?src=Box.html&amp;label=Geometries), [cylinders](https://sandcastle.cesium.com/?id=cylinders-and-cones), [spheres and ellipsoids](https://sandcastle.cesium.com/?id=spheres-and-ellipsoids)
   - [Corridors](https://sandcastle.cesium.com/?src=Corridor.html&amp;label=Geometries), [polyline volumes](https://sandcastle.cesium.com/?src=Polyline%20Volume.html&amp;label=Geometries), and [walls](https://sandcastle.cesium.com/?src=Wall.html&amp;label=Geometries)
-- Clamp polylines, polygons, labels, billboards, and ground-based primitives [to the ground/terrain](https://sandcastle.cesium.com/?src=Clamp%20to%20Terrain.html).
+- Clamp polylines, polygons, labels, billboards, and ground-based primitives [to the ground/terrain](https://sandcastle.cesium.com/?id=clamp-entities-to-ground).
 - Layer and [z-order](https://sandcastle.cesium.com/?src=Z-Indexing%20Geometry.html) ground-based primitives.
 - Create visual effects including:
   - [Shadows](https://sandcastle.cesium.com/?src=Shadows.html), including self-shadows and soft-shadows based on the sun position.
@@ -35,7 +35,7 @@ CesiumJS is built with care; code is publicly peer-reviewed, is unit tested with
 - Batching, culling, and JavaScript and GPU optimizations for performance. Optimized to reduce CPU and power usage when not animating.
 - Precision handling for large view distances ([logarithmic depth buffer and multiple frusta](https://cesium.com/blog/2018/05/24/logarithmic-depth/) to avoid z-fighting) and large world coordinates (emulated GPU double precision to avoid jitter
 - A 3D globe, 2D map, and Columbus view (2.5D) with the same API. 3D views can use a [perspective or orthographic projection](https://sandcastle.cesium.com/?src=Projection.html).
-- Display military symbology, such as MIL-STD-2525 and STANAG APP6, by [integrating with milsymbol](https://cesium.com/blog/2016/07/20/Cesium-and-milsymbol/).
+- Display military symbology, such as MIL-STD-2525 and STANAG APP6, by [integrating with milsymbol](https://cesium.com/blog/2016/07/20/cesium-and-milsymbol/).
 - [Cluster](https://sandcastle.cesium.com/?src=Clustering.html) points, labels and billboards.
 
 ## Widgets
@@ -61,5 +61,5 @@ CesiumJS is built with care; code is publicly peer-reviewed, is unit tested with
 ## Flexible Deployment
 - Use Cesium as a single .js file (plus .css and web-workers .js files) or with Asynchronous Module Definition (AMD) to include only what you use.
 - [Integrate with Webpack](https://cesium.com/blog/2017/10/18/cesium-and-webpack/)
-- Create cross-platform desktop apps with [Cesium and Electron](https://cesium.com/blog/2016/04/04/Creating-Cesium-Desktop-Apps-with-Electron/).
-- Create mobile apps with [Cesium and Cordova](https://cesium.com/blog/2016/05/18/An-Introduction-to-Cesium-Android-Apps-with-Cordova/)
+- Create cross-platform desktop apps with [Cesium and Electron](https://cesium.com/blog/2016/04/04/an-introduction-to-cesium-desktop-apps-with-electron/).
+- Create mobile apps with [Cesium and Cordova](https://cesium.com/blog/2016/05/18/an-introduction-to-cesium-android-apps-with-cordova/)
